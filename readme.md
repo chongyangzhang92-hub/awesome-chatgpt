@@ -71,6 +71,7 @@
 - [AI Chat](https://www.chatbar.top) - Cross-platform app that provides quick access to chatbots like ChatGPT from the menu bar. (Electron)
 - [ScreenSnapAI](https://screensnap.ai) - Native macOS app to chat about captured screenshots. ($)
 - [QChatGPT](https://github.com/timamus/QChatGPT) - ChatGPT cross-platform client made with the Quasar framework. (Electron)
+- [codex go](https://github.com/chongyangzhang92-hub/codex-go) - Native Android app running Codex CLI locally alongside an on-device background VirtualDisplay automation engine.
 
 ## Web apps
 
